@@ -1,4 +1,11 @@
-## 📌 Version 1.3.4 (current version)
+## 📌 Version 1.3.5 (current version)
+### 🆕 News
+1. New test commands for infinitives `/study-infinitive`, imperfects `/study-imperfect` and past participles `/study-participle`.
+### 🔁 Modifications
+1. Adding new and better documentation and modification of the code's architecture.
+2. Removing of the bug that was making `/leaderboard` unavailable.
+
+## ♻️ Version 1.3.4
 ### 🆕 News
 1. Translation of flags and capitals command name and description in `/flags` and `/capitals`.
 2. Reinstatement of bot presence message.
@@ -37,7 +44,7 @@ Fixed the bug where you wait too long before answering a test.
 
 ## ♻️ Version 1.2.2
 ### 🆕 News
-- New command to report a bug (now `\bug`).
+- New command to report a bug (now `/bug`).
 - English translation for some countries.
 
 ## ♻️ Version 1.2.1
