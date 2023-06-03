@@ -1,7 +1,20 @@
+## 🚧 Other upcoming features
+1. Full translation of countries and capitals names in English and Dutch.
+2. Full availability of Dutch in general translations
+
+## 🚧 Version 1.3.6 (upcoming version)
+### 🆕 News
+1. New command to displays questions about a theme (for now only theme available is philosophy : 65 questions) `/questions`. ⚠️ Questions are only translated in French. ⚠️
+2. New command to display a cards about a specific topic in a specific course (courses available : Algebra, Algorithmics, Electronics) `/cards`. ⚠️ cards are only translated in French. ⚠️ 
+3. A message containing informations is now send when the bots first joins a server.
+### 🔁 Modifications
+1. More informations and other changes in the `/info` command
+2. The selection of a new language is now done with a selection menu (no command option any more) `/setlang`.
+
 ## 📌 Version 1.3.5 (current version)
 ### 🆕 News
 1. New test commands for infinitives `/study-infinitive`, imperfects `/study-imperfect` and past participles `/study-participle`.
-### 🔁 Modifications
+### 🔁 Modifications and corrections
 1. Adding new and better documentation and modification of the code's architecture.
 2. Removing of the bug that was making `/leaderboard` unavailable.
 
