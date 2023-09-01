@@ -1,8 +1,7 @@
-## 🚧 Other upcoming features
+## 🚧 Version 1.3.7 (upcoming version)
+### 🆕 News
 1. Full translation of countries and capitals names in English and Dutch.
 2. Full availability of Dutch in general translations
-
-## 🚧 Version 1.3.7 (upcoming version)
 ### 🔁 Modifications
 1. Update and adding of some cards `/cards`.
 2. Adding informations about the new `/questions` and `/cards` in the `/info` command.
