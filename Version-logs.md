@@ -5,6 +5,7 @@
 ## 🚧 Version 1.3.7 (upcoming version)
 ### 🔁 Modifications
 1. Update and adding of some cards `/cards`.
+2. Adding informations about the new `/questions` and `/cards` in the `/info` command.
 
 ## 📌 Version 1.3.6 (current version)
 ### 🆕 News
