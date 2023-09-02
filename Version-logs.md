@@ -1,12 +1,26 @@
-## 🚧 Version 1.3.7 (upcoming version)
+## 🚧 Other upcoming features
+1. Translation of all cards available in `/cards`.
+2. Translation of all questions available in `/questions`.
+3. Inversion system for the `/flags` and `/capitals` commands.
+
+## 🚧 Version 1.3.8 (upcoming version)
 ### 🆕 News
-1. Full translation of countries and capitals names in English and Dutch.
-2. Full availability of Dutch in general translations
+1. New website for the bot (the old one will be deleted afterwards).
+### 🔁 Modifications
+1. Rework of the `/truefalse` system with new subject separation and possible merge with the `/questions` system.
+2. Updating of the terms of services and privacy policy.
+3. Rework of the `/study-imperfect` `/study-participle` and `/study-infinitive` commands (currently not working properly).
+
+## 📌 Version 1.3.7 (current version)
+### 🆕 News
+1. Full translation of countries and capitals names in English and Dutch (`/flags` and `/capitals`).
+2. Full availability of Dutch in general translations.
 ### 🔁 Modifications
 1. Update and adding of some cards `/cards`.
-2. Adding informations about the new `/questions` and `/cards` in the `/info` command.
+2. Adding informations about the **study** and **irregular verbs** commands in `/info` + a new footer.
+3. Update of the readme.
 
-## 📌 Version 1.3.6 (current version)
+## ♻️ Version 1.3.6
 ### 🆕 News
 1. New command to displays questions about a theme (for now only theme available is philosophy : 65 questions) `/questions`. ⚠️ Questions are only translated in French. ⚠️
 2. New command to display a cards about a specific topic in a specific course (courses available : Algebra, Algorithmics, Electronics) `/cards`. ⚠️ cards are only translated in French. ⚠️ 
