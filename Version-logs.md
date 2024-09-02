@@ -3,15 +3,18 @@
 2. Translation of all questions available in `/questions`.
 3. Inversion system for the `/flags` and `/capitals` commands.
 
-## 🚧 Version 1.3.8 (upcoming version)
-### 🆕 News
-1. New website for the bot (the old one will be deleted afterwards).
+## 🚧 Version 1.3.9
 ### 🔁 Modifications
-1. Rework of the `/truefalse` system with new subject separation and possible merge with the `/questions` system.
-2. Updating of the terms of services and privacy policy.
-3. Rework of the `/study-imperfect` `/study-participle` and `/study-infinitive` commands (currently not working properly).
+1. Rework of the `/study-imperfect` `/study-participle` and `/study-infinitive` commands (currently not working properly).
 
-## 📌 Version 1.3.7 (current version)
+## 📌 Version 1.3.8 (upcoming version)
+### 🆕 News
+1. New website for the bot.
+### 🔁 Modifications
+1. Rework of the `/truefalse` system with new subject separation.
+2. Updating of the terms of services and privacy policy.
+
+## ♻️ Version 1.3.7
 ### 🆕 News
 1. Full translation of countries and capitals names in English and Dutch (`/flags` and `/capitals`).
 2. Full availability of Dutch in general translations.
