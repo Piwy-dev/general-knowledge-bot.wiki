@@ -11,7 +11,7 @@
 ### 🆕 News
 1. New website for the bot.
 ### 🔁 Modifications
-1. Rework of the `/truefalse` system with new subject separation.
+1. Rework of the `/truefalse` system and fix interaction bug.
 2. Updating of the terms of services and privacy policy.
 
 ## ♻️ Version 1.3.7
