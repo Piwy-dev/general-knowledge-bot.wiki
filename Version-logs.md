@@ -3,11 +3,11 @@
 2. Translation of all questions available in `/questions`.
 3. Inversion system for the `/flags` and `/capitals` commands.
 
-## 🚧 Version 1.3.9
+## 🚧 Version 1.3.9 (upcoming version)
 ### 🔁 Modifications
 1. Rework of the `/study-imperfect` `/study-participle` and `/study-infinitive` commands (currently not working properly).
 
-## 📌 Version 1.3.8 (upcoming version)
+## 📌 Version 1.3.8 (current version) 
 ### 🆕 News
 1. New website for the bot.
 ### 🔁 Modifications
