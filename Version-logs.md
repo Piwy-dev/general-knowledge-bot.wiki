@@ -1,11 +1,8 @@
-## 🚧 Other upcoming features
+## 🚧 Version 1.3.9 (upcoming version)
+### 🆕 News
 1. Translation of all cards available in `/cards`.
 2. Translation of all questions available in `/questions`.
 3. Inversion system for the `/flags` and `/capitals` commands.
-
-## 🚧 Version 1.3.9 (upcoming version)
-### 🔁 Modifications
-1. Rework of the `/study-imperfect` `/study-participle` and `/study-infinitive` commands (currently not working properly).
 
 ## 📌 Version 1.3.8 (current version) 
 ### 🆕 News
@@ -13,6 +10,8 @@
 ### 🔁 Modifications
 1. Rework of the `/truefalse` system and fix interaction bug.
 2. Updating of the terms of services and privacy policy.
+### 🔁 Corrections
+1. Fix timeout problem in `study-infinitive`, `study-imperfect` and `study-participle`.
 
 ## ♻️ Version 1.3.7
 ### 🆕 News
